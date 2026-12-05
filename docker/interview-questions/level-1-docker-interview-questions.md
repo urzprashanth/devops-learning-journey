@@ -1,7 +1,6 @@
 Section 1 – Docker fundamentals
-Q1. What is Docker?
 
-Interview answer:
+Q1. What is Docker?
 
 Docker is a containerization platform used to package applications along with their dependencies into containers. It helps applications run consistently across different environments without depending heavily on the underlying host configuration.
 
