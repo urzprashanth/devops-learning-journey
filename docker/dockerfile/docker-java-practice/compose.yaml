@@ -1,0 +1,16 @@
+
+services:
+
+  java-app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+
+    image: my-java-app:v2
+
+    container_name: java-compose-container
+
+    ports: 
+      - "8080:8080"
+
+    restart: unless-stopped
